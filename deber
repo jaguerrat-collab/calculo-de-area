@@ -1,0 +1,29 @@
+public class CalculadoraArea {
+
+    public static void main(String[] args) {
+        // 1. Declaración de variables (datos de entrada)
+        double base = 15.5;
+        double altura = 10.0;
+
+        // 2. Llamada al método y almacenamiento del resultado
+        double resultado = calcularAreaRectangulo(base, altura);
+
+        // 3. Mostrar el resultado en consola
+        System.out.println("El área del rectángulo con base " + base + 
+                           " y altura " + altura + " es: " + resultado);
+    }
+
+    /**
+     * Método que calcula el área de un rectángulo
+     * @param b Base del rectángulo
+     * @param h Altura del rectángulo
+     * @return El producto de la base por la altura
+     */
+    public static double calcularAreaRectangulo(double b, double h) {
+        // Realizar el cálculo
+        double area = b * h;
+        
+        // Retornar el resultado
+        return area;
+    }
+}
